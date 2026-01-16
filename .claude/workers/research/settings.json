@@ -1,0 +1,24 @@
+{
+  "disableAllHooks": true,
+  "permissions": {
+    "deny": [
+      "Bash(rm:*)",
+      "Bash(git push:*)",
+      "Bash(git reset:*)",
+      "Bash(git rebase:*)",
+      "Bash(sudo:*)",
+      "Bash(chmod:*)",
+      "Bash(chown:*)",
+      "mcp__obsidian__delete_vault_file",
+      "mcp__obsidian__delete-note",
+      "mcp__obsidian__update_active_file",
+      "mcp__obsidian__move-note",
+      "mcp__obsidian__edit-note",
+      "mcp__slack__chat_postMessage",
+      "mcp__mcp-atlassian__jira_create_issue",
+      "mcp__mcp-atlassian__jira_update_issue",
+      "mcp__mcp-atlassian__confluence_create_page",
+      "mcp__mcp-atlassian__confluence_update_page"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+# IDE files
+.idea
+
+
+# Obsidian
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+.obsidian/backlink.json
+.obsidian/starred.json
+.obsidian/plugins/**/data.json
+
+# Claude Code
+.claude/settings.local.json
+.claude/hooks/.active-session
+.claude/hooks/.log-queue.jsonl
+.claude/hooks/.log-worker.pid
+.claude/workers/.shared/logs/*
+.claude/workers/*/.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*~

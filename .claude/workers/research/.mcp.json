@@ -1,0 +1,37 @@
+{
+  "mcpServers": {
+    "slack": {
+      "command": "docker",
+      "args": [
+        "run", "-i", "--rm",
+        "--env-file", "/path/to/slack-mcp.env",
+        "ghcr.io/korotovsky/slack-mcp-server:latest",
+        "mcp-server", "--transport", "stdio"
+      ]
+    },
+    "mcp-atlassian": {
+      "type": "stdio",
+      "command": "docker",
+      "args": [
+        "run", "-i", "--rm",
+        "-e", "JIRA_URL",
+        "-e", "JIRA_USERNAME",
+        "-e", "JIRA_API_TOKEN",
+        "-e", "CONFLUENCE_URL",
+        "-e", "CONFLUENCE_USERNAME",
+        "-e", "CONFLUENCE_API_TOKEN",
+        "-e", "ENABLED_TOOLS",
+        "ghcr.io/sooperset/mcp-atlassian:latest"
+      ],
+      "env": {
+        "JIRA_URL": "https://your-company.atlassian.net",
+        "JIRA_USERNAME": "${JIRA_USER}@company.com",
+        "JIRA_API_TOKEN": "${ATLASSIAN_API_KEY}",
+        "CONFLUENCE_URL": "https://your-company.atlassian.net/wiki",
+        "CONFLUENCE_USERNAME": "${JIRA_USER}@company.com",
+        "CONFLUENCE_API_TOKEN": "${ATLASSIAN_API_KEY}",
+        "ENABLED_TOOLS": "jira_search,jira_get_issue,jira_get_all_projects,jira_get_project_issues,jira_get_transitions,jira_search_fields,jira_get_agile_boards,jira_get_board_issues,confluence_search,confluence_get_page,confluence_get_page_children,confluence_get_comments,confluence_get_labels"
+      }
+    }
+  }
+}
